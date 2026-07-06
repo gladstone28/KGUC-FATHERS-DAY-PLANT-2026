@@ -1,5 +1,5 @@
 
-This Repo tracks pictures of the Fathers Day gift to the KGYC men on Fathers day 21 June 2026. Pictures are taken as close to the ffoloowing Monday for every week. Men who responds to the invitation to send pictures get them place here
+This Repo tracks pictures of the Fathers Day gift to the KGYC men on Fathers day 21 June 2026. Pictures are taken as close to the following Monday for every week. Men who responds to the invitation to send pictures get them place here
 
 So far picrures are from the following men
 
